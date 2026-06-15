@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(\"cleaned\")",
+      "PowerShell($n = git config --global user.name; $e = git config --global user.email; \"global name: [$n]\"; \"global email: [$e]\"; $ln = git config --local user.name; $le = git config --local user.email; \"local name: [$ln]\"; \"local email: [$le]\")"
+    ]
+  }
+}
